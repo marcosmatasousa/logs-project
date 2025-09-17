@@ -33,7 +33,7 @@ cd logs-project
 ### 2. Build the applications
 
 Make sure you have Maven installed locally.
-Inside each application folder (log-producer and metrics-service):
+Inside the application folder (log-producer and metrics-service):
 ```bash
 mvn clean package -DskipTests
 ```
